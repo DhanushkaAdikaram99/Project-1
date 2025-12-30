@@ -1,0 +1,55 @@
+######## Making virtual environment #########
+
+python --version
+python -m venv myenv
+cd myenv
+cd Scripts
+activate
+
+pip list
+pip install pandas
+pip list
+
+deactivate
+
+
+######  Installing Packages #############
+
+pip install pandas
+pip install pandas openpyxl       ## for open excel file as a dataframe
+pip install ipykernel             ## for Jupiter note book
+pip install matplotlib            ## for matplotlib package
+pip install scikit-learn          ## import scikit learn for machine learning model, data preprocessing
+pip install streamlit             ## for the stramlit package
+
+##### Installing many packages simultaneously ############
+
+pip install -r requirements.txt   ## install all packages inside of the requirements.txt
+
+
+####### Importing libraries ###########
+
+import pandas as pd
+import matplotlib.pyplot as plt
+from sklearn.neighbors import KNeighborsRegressor      ## import K-nearest neighbor regression model
+from sklearn.pipeline import make_pipeline             ## import pipeline
+from sklearn.preprocessing import MinMaxScaler         ## import Minmaxscaler for data
+from sklearn.model_selection import train_test_split   ## using for splitting data set as training and testing
+from sklearn.matric import r2_score, mean_squred_error ## model evaluation functions
+import numpy as np                                     ## import numpy package
+import joblib                                          ## use for saving the models
+
+import stramlit as st                                  ## use for deployee
+import pandas as pd
+import joblib
+import sklearn
+import numpy as np
+ 
+
+####### Runing streamlit app ##########
+
+stramlit run global_app.py
+
+
+
+
